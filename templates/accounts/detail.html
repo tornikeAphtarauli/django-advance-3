@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+</head>
+<body>
+    <h2>Profile: {{ object.username }}</h2>
+    <h2>ID: {{ object.id }} </h2>
+    <h2>Joined: {{ object.date_joined }}</h2>
+
+    <p>Email: {{ object.email }}</p>
+    <p>bio: {{ object.posts.bio }}</p>
+
+    <h3>Posts</h3>
+    <ul>
+        {% for post in posts %}
+            <li>{{ post }}</li>
+        {% empty %}
+            <li>No posts yet</li>
+        {% endfor %}
+    </ul>
+
+    
+</body>
+</html>
